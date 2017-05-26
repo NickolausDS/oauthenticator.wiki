@@ -27,7 +27,6 @@ For most purposes, only the access token will be needed, and the result looks li
 
 `tc` should be everything required for transfer. After running the snippet below, it should display a list of recently used endpoints:
 
-    tc = globus_sdk.TransferClient(...)
     endpoint = tc.get_endpoint(endpoint_id)
     print("Endpoint name:",
         endpoint["display_name"] or endpoint["canonical_name"])
