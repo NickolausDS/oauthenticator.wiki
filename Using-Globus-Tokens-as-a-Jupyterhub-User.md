@@ -1,4 +1,4 @@
-The following is an example for how to start transfers as a *user* after logging into Jupyterhub. It assumes the admin has already setup Jupyterhub correctly, and that the user has started up a python Notebook.
+The following is an example for how to start transfers as a *user* after logging into Jupyterhub. It assumes the admin has already setup Jupyterhub correctly by [enabling auth_state](http://jupyterhub.readthedocs.io/en/latest/reference/authenticators.html#authentication-state), and that the user has started up a python Notebook.
 
 First off, a user logs into Jupyterhub. Once they start up a Python Notebook, they need to get their tokens:
 
